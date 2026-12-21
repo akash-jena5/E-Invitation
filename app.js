@@ -119,10 +119,12 @@ function setupBackgroundMusic(musicCfg) {
 
   const updateButtonUI = () => {
     const isMuted = audio.muted || audio.paused;
-    toggleBtn.textContent = isMuted
-      ? `🔇 ${musicCfg.unmuteLabel || "Play Music"}`
-      : `🔊 ${musicCfg.muteLabel || "Mute Music"}`;
+    toggleBtn.textContent = isMuted ? "🔇" : "🔊";
     toggleBtn.setAttribute("aria-pressed", String(isMuted));
+    toggleBtn.setAttribute(
+      "aria-label",
+      isMuted ? musicCfg.unmuteLabel || "Play Music" : musicCfg.muteLabel || "Mute Music"
+    );
     toggleBtn.classList.toggle("is-muted", isMuted);
   };
 

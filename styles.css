@@ -105,18 +105,15 @@ img {
   position: absolute;
   left: 0;
   right: 0;
-  height: 16px;
+  height: 62px;
   z-index: 4;
   pointer-events: none;
-  background-image:
-    linear-gradient(45deg, var(--gold-bright) 25%, transparent 25%),
-    linear-gradient(-45deg, var(--gold-bright) 25%, transparent 25%),
-    linear-gradient(45deg, transparent 75%, var(--gold) 75%),
-    linear-gradient(-45deg, transparent 75%, var(--emerald-deep) 75%);
-  background-size: 16px 16px;
-  background-position: 0 0, 0 8px, 8px -8px, -8px 0;
-  opacity: 0.92;
-  border-block: 2px solid var(--gold-bright);
+  background-color: #4a0e19;
+  background-image: url("./assets/images/jhoti.png");
+  background-repeat: repeat-x;
+  background-position: center;
+  background-size: 220px 62px;
+  opacity: 1;
 }
 
 .pasapalli-band::before {
@@ -860,6 +857,39 @@ button:focus-visible {
   margin: 28px auto 0;
 }
 
+/* Subtle Rotating Konark Chakra Watermark behind 2nd Page */
+#couple {
+  position: relative;
+  overflow: hidden;
+}
+
+#couple::before {
+  content: "";
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  width: min(76vw, 560px);
+  height: min(76vw, 560px);
+  transform: translate(-50%, -50%);
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 200 200' fill='none' stroke='%23d4af37' stroke-width='1.5'%3E%3Ccircle cx='100' cy='100' r='92' stroke-width='2.5'/%3E%3Ccircle cx='100' cy='100' r='82' stroke-dasharray='3 4'/%3E%3Ccircle cx='100' cy='100' r='74' stroke-width='1.5'/%3E%3Ccircle cx='100' cy='100' r='22' stroke-width='2.5'/%3E%3Ccircle cx='100' cy='100' r='12'/%3E%3Ccircle cx='100' cy='100' r='5' fill='%23d4af37'/%3E%3C!-- 16 Main Spokes --%3E%3Cg stroke-width='2'%3E%3Cline x1='100' y1='26' x2='100' y2='78'/%3E%3Cline x1='100' y1='122' x2='100' y2='174'/%3E%3Cline x1='26' y1='100' x2='78' y2='100'/%3E%3Cline x1='122' y1='100' x2='174' y2='100'/%3E%3Cline x1='47.7' y1='47.7' x2='84.4' y2='84.4'/%3E%3Cline x1='115.6' y1='115.6' x2='152.3' y2='152.3'/%3E%3Cline x1='152.3' y1='47.7' x2='115.6' y2='84.4'/%3E%3Cline x1='84.4' y1='115.6' x2='47.7' y2='152.3'/%3E%3Cline x1='71.7' y1='31.6' x2='91.6' y2='79.7'/%3E%3Cline x1='108.4' y1='120.3' x2='128.3' y2='168.4'/%3E%3Cline x1='128.3' y1='31.6' x2='108.4' y2='79.7'/%3E%3Cline x1='91.6' y1='120.3' x2='71.7' y2='168.4'/%3E%3Cline x1='31.6' y1='71.7' x2='79.7' y2='91.6'/%3E%3Cline x1='120.3' y1='108.4' x2='168.4' y2='128.3'/%3E%3Cline x1='31.6' y1='128.3' x2='79.7' y2='108.4'/%3E%3Cline x1='120.3' y1='91.6' x2='168.4' y2='71.7'/%3E%3C/g%3E%3C!-- Decorative Outer Ring Dots --%3E%3Ccircle cx='100' cy='18' r='2.5' fill='%23d4af37'/%3E%3Ccircle cx='100' cy='182' r='2.5' fill='%23d4af37'/%3E%3Ccircle cx='18' cy='100' r='2.5' fill='%23d4af37'/%3E%3Ccircle cx='182' cy='100' r='2.5' fill='%23d4af37'/%3E%3C/svg%3E");
+  background-repeat: no-repeat;
+  background-position: center;
+  background-size: contain;
+  opacity: 0.2;
+  pointer-events: none;
+  z-index: 1;
+  animation: konark-spin 80s linear infinite;
+}
+
+@keyframes konark-spin {
+  from {
+    transform: translate(-50%, -50%) rotate(0deg);
+  }
+  to {
+    transform: translate(-50%, -50%) rotate(360deg);
+  }
+}
+
 .person-card {
   position: relative;
   padding: 26px 24px 28px;
@@ -921,7 +951,7 @@ button:focus-visible {
   line-height: 1.05;
 }
 
-/* Countdown Band */
+/* Countdown Band — Royal Pattachitra / Tala-Patra Scroll */
 .countdown-band {
   padding-block: 112px;
   overflow: hidden;
@@ -935,51 +965,92 @@ button:focus-visible {
   height: 460px;
   transform: translate(-50%, -50%);
   color: var(--gold-bright);
-  opacity: 0.08;
+  opacity: 0.06;
   pointer-events: none;
 }
 
-.countdown-wrap {
-  max-width: 860px;
-  margin: auto;
-}
-
+/* Side Roll Caps using Pseudo-elements on .countdown */
 .countdown {
+  position: relative;
   display: grid;
   grid-template-columns: repeat(4, minmax(0, 1fr));
-  gap: 14px;
-  margin-top: 34px;
+  gap: 18px;
+  margin-top: 4px;
 }
 
+/* Left Scroll Rod */
+.countdown-band .countdown-wrap {
+  margin-inline: auto;
+}
+
+/* Circular Mandala Unit Rings */
 .unit {
-  padding: 24px 10px;
-  border: 1px solid rgba(243, 213, 141, 0.42);
-  border-radius: 18px;
-  background: rgba(56, 20, 26, 0.46);
-  backdrop-filter: blur(4px);
-  box-shadow: inset 0 0 0 4px rgba(243, 213, 141, 0.08);
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  aspect-ratio: 1 / 1;
+  padding: 18px;
+  border: 0;
+  border-radius: 50%;
+  background: radial-gradient(circle, #faf0d8 52%, transparent 53%);
+  box-shadow: none;
+  backdrop-filter: none;
+}
+
+.unit::before {
+  content: "";
+  position: absolute;
+  inset: -6px;
+  border-radius: 60%;
+  background-image: url("https://static.vecteezy.com/system/resources/thumbnails/031/230/199/small_2x/luxury-golden-circle-frame-with-vintage-mandala-gold-circular-pattern-clipart-free-vector.jpg");
+  background-repeat: no-repeat;
+  background-position: center;
+  background-size: contain;
+  pointer-events: none;
 }
 
 .num {
+  position: relative;
+  z-index: 1;
   display: block;
   font-family: "Cinzel", serif;
-  font-size: clamp(2rem, 6vw, 3.6rem);
+  font-weight: 700;
+  font-size: clamp(1.8rem, 4.5vw, 2.8rem);
   line-height: 1;
-  color: var(--gold-bright);
+  color: #6b1d18;
 }
 
 .label {
+  position: relative;
+  z-index: 1;
   display: block;
-  margin-top: 8px;
+  margin-top: 6px;
   font: 600 0.65rem "Plus Jakarta Sans", sans-serif;
-  letter-spacing: 0.16em;
+  letter-spacing: 0.14em;
   text-transform: uppercase;
-  color: rgba(255, 248, 235, 0.85);
+  color: #7d3622;
 }
 
 .married {
   font: 400 2.8rem "Alex Brush", cursive;
-  color: var(--gold-bright);
+  color: #6b1d18;
+}
+
+@media (max-width: 600px) {
+  .countdown-wrap {
+    padding: 46px 18px 44px;
+  }
+
+  .countdown {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 20px;
+  }
+
+  .unit {
+    padding: 12px;
+  }
 }
 
 /* Formal Pattachitra / Tala-Patra Invitation Card */
@@ -1863,22 +1934,46 @@ footer {
   }
 }
 
-/* Non-fixed Hero Music Toggle Button */
+/* Non-fixed Top-Right Hero Music Icon Button */
 #music-toggle-btn {
+  position: fixed;
+  top: max(20px, env(safe-area-inset-top));
+  right: max(20px, env(safe-area-inset-right));
+  z-index: 60;
+  width: 28px;
+  height: 28px;
+  min-height: 28px;
+  padding: 0;
+  border-radius: 50%;
   display: inline-flex;
   align-items: center;
-  gap: 8px;
+  justify-content: center;
+  font-size: 1.2rem;
+  line-height: 1;
+  background: rgba(66, 24, 31, 0.55);
+  border: 1px solid rgba(243, 213, 141, 0.75);
+  color: var(--gold-bright);
+  box-shadow: 0 6px 18px rgba(0, 0, 0, 0.3);
+  backdrop-filter: blur(6px);
+}
+
+#music-toggle-btn:hover {
+  transform: scale(1.06);
+  background: rgba(66, 24, 31, 0.8);
 }
 
 #music-toggle-btn.is-muted {
-  opacity: 0.78;
+  opacity: 0.72;
   border-style: dashed;
 }
 
 @media (max-width: 600px) {
   #music-toggle-btn {
     display: inline-flex !important;
+    width: 42px;
+    height: 42px;
     min-height: 42px;
-    padding: 0 20px;
+    top: max(14px, env(safe-area-inset-top));
+    right: max(14px, env(safe-area-inset-right));
   }
 }
