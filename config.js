@@ -51,22 +51,22 @@ export const WEDDING_CONFIG = {
     odiaLabel: "ଶୁଭ ବିବାହ",
     kicker: "Shubha Vivaha · Wedding Invitation",
     coupleNames: "Akash & Rasmita",
-    subtitle: "Two families, timeless grace, and auspicious beginnings in Odisha.",
+    subtitle: "Two souls, one destiny, and a lifetime of love.",
     dateLine: "Friday, 12 February 2027",
     monogram: "A & R",
-    tapPrompt: "Tap to open",
+    tapPrompt: "TAP SEAL TO ENTER INVITATION",
   },
 
   hero: {
-    odiaBlessing: "॥ ॐ श्री गणेशाय नमः • जय जगन्नाथ ॥",
-    blessing: "Together With Their Families",
+    odiaBlessing: "॥ ଶ୍ରୀ ଗଣେଶାୟ ନମଃ • ଜୟ ଜଗନ୍ନାଥ ॥",
+    blessing: "Duburi, Jajpur, Odisha • Baleshwar, Odisha",
     odiaTitle: "ଶୁଭ ବିବାହ",
-    kicker: "Request the honour of your presence at the wedding of",
+    kicker: "With the blessing of our families, we invite you to the wedding of",
     partnerOne: "Akash Jena",
     partnerTwo: "Rasmita Sahoo",
     ampersand: "&",
     subtitle:
-      "A celebration of love, togetherness, and timeless Odia grace as two families unite in joy.",
+      "Two souls, one destiny - celebrating love, laughter, and odia traditions.",
     dateDisplay: "Friday, 12 February 2027 · 07:00 PM IST",
     ctaLabel: "Explore Invitation",
     ctaHref: "#invitation",
@@ -79,9 +79,9 @@ export const WEDDING_CONFIG = {
   couple: {
     odiaKicker: "ବର ଓ କନ୍ୟା",
     kicker: "Cherished Moments",
-    heading: "Two Hearts, One Beginning",
+    heading: "MEET THE BRIDE & GROOM",
     intro:
-      "“Two hearts, two families, and a lifetime of grace beginning together.”",
+      "“Guided by love, tradition, and the blessings of our beloved families.”",
     partners: [
       {
         odiaRole: "ବର",
@@ -105,9 +105,9 @@ export const WEDDING_CONFIG = {
   },
 
   countdown: {
-    odiaKicker: "ମାଙ୍ଗଳିକ ପ୍ରତୀକ୍ଷା",
-    kicker: "Counting Every Moment",
-    heading: "Until We Say Forever",
+    odiaKicker: "ଶୁଭ ଲଗ୍ନର ଅପେକ୍ଷା",
+    kicker: "AWAITING THE AUSPICIOUS HOUR",
+    heading: "COUNTDOWN TO FOREVER",
     // Automatically switches to pastMessage once targetDate has passed (never goes negative)
     targetDate: "2027-02-12T11:00:00+05:30",
     pastMessage: "ଶୁଭ ବିବାହ ସମ୍ପନ୍ନ · Happily Married",
@@ -121,13 +121,13 @@ export const WEDDING_CONFIG = {
 
   invitation: {
     odiaKicker: "ନିମନ୍ତ୍ରଣ ପତ୍ର",
-    kicker: "01 · The Invitation",
-    heading: "Two Families, One Beginning",
+    kicker: "The Invitation",
+    heading: "CORDIALLY INVITING YOU",
     showCrest: true,
     odiaHeader: "ଶ୍ରୀ ଗଣେଶାୟ ନମଃ • ଜୟ ଜଗନ୍ନାଥ",
     mantraLines: [],
     introCopy:
-      "With heartfelt joy and gratitude, Niranjan Jena & Bandita Jena invite you to grace the wedding celebrations of their beloved son",
+      "With the blessings of Lord Jagannath and our elders, we joyfully invite you to grace the wedding celebrations of",
     firstName: "Akash",
     firstParents: "Son of Niranjan Jena & Bandita Jena",
     withLabel: "With",
@@ -137,7 +137,7 @@ export const WEDDING_CONFIG = {
     grandparentsNames: "Smt. Godavari Jena & Late Purushottam Jena",
     dateLine: "On Friday, 12th February 2027 · 07:00 PM IST",
     venueLine: "At Duburi, Jajpur, Odisha",
-    closingLine: "Your presence will make every moment truly unforgettable.",
+    closingLine: "Your blessings and presence are the greatest gift we could ask for.",
     pdfUrl: "",
     enablePrintPdf: true,
     printPdfLabel: "Download PDF",
@@ -148,21 +148,21 @@ export const WEDDING_CONFIG = {
 
   celebrations: {
     odiaKicker: "ବିବାହ ଉତ୍ସବ",
-    kicker: "02 · Wedding Celebrations",
+    kicker: "Wedding Celebrations",
     heading: "Schedule of Events",
     events: [
       {
-        number: "୧",
+        number: "1",
         odiaName: "ହଳଦୀ ଓ ମେହେନ୍ଦୀ",
         title: "Haldi & Mehendi",
         dateTime: "11 Feb 2027 · Thursday · 10:00 AM",
-        venue: "Fulwar Kasaba, Baleshwar",
+        venue: "Groom's Residence, Fulwar Kasaba, Baleshwar",
         mapUrl: "https://maps.app.goo.gl/osJMUvexWkubVMmm8",
         directionsLabel: "Get Directions",
         icon: "haldi",
       },
       {
-        number: "୨",
+        number: "2",
         odiaName: "ଶୁଭ ବିବାହ",
         title: "Wedding Ceremony",
         dateTime: "12 Feb 2027 · Friday · 07:00 PM",
@@ -173,7 +173,7 @@ export const WEDDING_CONFIG = {
         icon: "wedding",
       },
       {
-        number: "୩",
+        number: "3",
         odiaName: "ପ୍ରୀତି ଭୋଜନ",
         title: "Reception",
         dateTime: "14 Feb 2027 · Sunday · 7:30 PM",
@@ -187,8 +187,9 @@ export const WEDDING_CONFIG = {
 
   album: {
     odiaKicker: "ସ୍ମୃତିର ଝଲକ",
-    kicker: "03 · Cherished Moments",
-    heading: "Akash & Rasmita",
+    kicker: "Cherished Moments",
+    heading: "OUR STORY IN FRAMES",
+    subtitle: "A few favorite memories before we begin our forever.",
     photos: [
       {
         src: "./assets/images/8.jpg",
@@ -232,7 +233,7 @@ export const WEDDING_CONFIG = {
     odiaKicker: "ଉତ୍ସବ ସ୍ଥଳ",
     kicker: "Getting There",
     heading: "Celebration Venues",
-    introScript: "We look forward to celebrating with you in Balasore",
+    introScript: "We look forward to celebrating with you in Balasore and Jajpur.",
     venues: [
       {
         id: "haldi",
@@ -241,7 +242,7 @@ export const WEDDING_CONFIG = {
         name: "Fulwar Kasaba",
         address: "Baleshwar, Odisha",
         fullAddress: "Fulwar Kasaba, Baleshwar",
-        dateTime: "Friday, 22 Feb 2027 · 10:00 AM",
+        dateTime: "Thursday, 11 Feb 2027 · 10:00 AM",
         mapTitle: "Fulwar Kasaba",
         mapSubtitle: "BALESHWAR, ODISHA",
         mapUrl: "https://maps.app.goo.gl/osJMUvexWkubVMmm8",
@@ -307,12 +308,12 @@ export const WEDDING_CONFIG = {
     photoAlt: "Akash Jena and Rasmita Sahoo together",
     photoPosition: "50% 12%",
     odiaKicker: "ସସ୍ନେହ ନିମନ୍ତ୍ରଣ",
-    kicker: "04 · Warmest Welcomes",
+    kicker: "WITH LOVE & GRATITUDE",
     coupleFullNames: "Akash Jena & Rasmita Sahoo",
     dateDisplay: "Friday, 12 February 2027 · 07:00 PM IST",
     venueDisplay: "Hotel Deo Residency, Duburi, Jajpur · Sai Garden Mandap, Baleshwar",
     compliments: "With the Blessings of Late Purushottam Jena & Smt. Godavari Jena · Niranjan Jena & Bandita Jena",
-    rsvpLabel: "For directions, travel assistance, or personal greetings",
+    rsvpLabel: "For directions, RSVP, or travel assistance:",
     rsvpContacts: [
       {
         name: "Niranjan Jena",

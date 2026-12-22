@@ -117,6 +117,9 @@ function setupBackgroundMusic(musicCfg) {
   audio.volume = typeof musicCfg.volume === "number" ? musicCfg.volume : 0.45;
   toggleBtn.hidden = false;
 
+  let userPaused = false;
+  let hasStarted = false;
+
   const updateButtonUI = () => {
     const isMuted = audio.muted || audio.paused;
     toggleBtn.textContent = isMuted ? "🔇" : "🔊";
@@ -130,18 +133,38 @@ function setupBackgroundMusic(musicCfg) {
 
   toggleBtn.addEventListener("click", () => {
     if (audio.paused) {
+      userPaused = false;
       audio.muted = false;
       audio.play().catch(() => {});
     } else {
       audio.muted = !audio.muted;
+      userPaused = audio.muted;
     }
     updateButtonUI();
+  });
+
+  // Pause when switching tabs / minimizing browser; resume when returning
+  document.addEventListener("visibilitychange", () => {
+    if (!hasStarted) return;
+    if (document.hidden) {
+      audio.pause();
+    } else if (!userPaused && !audio.muted) {
+      audio.play().catch(() => {});
+    }
+    updateButtonUI();
+  });
+
+  // Also pause if user navigates away or closes the page on mobile
+  window.addEventListener("pagehide", () => {
+    audio.pause();
   });
 
   updateButtonUI();
 
   return {
     start() {
+      hasStarted = true;
+      userPaused = false;
       audio.muted = false;
       audio
         .play()
@@ -525,6 +548,7 @@ function renderAlbumAndLightbox(album) {
   setText("album-odia-kicker", album.odiaKicker);
   setText("album-kicker", album.kicker);
   setText("album-heading", album.heading);
+  setText("album-subtitle", album.subtitle);
 
   const grid = document.getElementById("album-grid");
   grid.innerHTML = "";

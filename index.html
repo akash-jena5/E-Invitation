@@ -63,15 +63,66 @@
         <p class="opening-date" id="opening-date"></p>
 
         <div class="lotus-seal-wrap">
-          <svg class="lotus-halo" viewBox="0 0 160 160" aria-hidden="true">
-            <circle cx="80" cy="80" r="72" fill="none" stroke="currentColor" stroke-width="0.9" stroke-dasharray="2 5" />
-            <circle cx="80" cy="80" r="60" fill="none" stroke="currentColor" stroke-width="1.1" />
-            <path
-              d="M80 12c6 12 6 22 0 32-6-10-6-20 0-32zm0 104c6 10 6 20 0 32-6-12-6-22 0-32zM12 80c12-6 22-6 32 0-10 6-20 6-32 0zm104 0c10-6 20-6 32 0-12 6-22 6-32 0zM32 32c11 4 19 12 23 23-11-4-19-12-23-23zm73 73c11 4 19 12 23 23-11-4-19-12-23-23zm23-73c-4 11-12 19-23 23 4-11 12-19 23-23zm-73 73c-4 11-12 19-23 23 4-11 12-19 23-23z"
-              fill="none"
-              stroke="currentColor"
-              stroke-width="1.1"
-            />
+          <svg class="lotus-halo" viewBox="0 0 200 200" aria-hidden="true">
+            <defs>
+              <linearGradient id="haloGold" x1="0%" y1="0%" x2="100%" y2="100%">
+                <stop offset="0%" stop-color="#fff0bd" />
+                <stop offset="35%" stop-color="#d4af37" />
+                <stop offset="70%" stop-color="#9e7226" />
+                <stop offset="100%" stop-color="#f3d58d" />
+              </linearGradient>
+              <radialGradient id="haloGlow" cx="50%" cy="50%" r="50%">
+                <stop offset="55%" stop-color="#f3d58d" stop-opacity="0.28" />
+                <stop offset="100%" stop-color="#f3d58d" stop-opacity="0" />
+              </radialGradient>
+            </defs>
+
+            <!-- Soft Golden Ambient Glow -->
+            <circle cx="100" cy="100" r="96" fill="url(#haloGlow)" />
+
+            <!-- Outer Fine Beaded & Solid Rings -->
+            <circle cx="100" cy="100" r="88" fill="none" stroke="url(#haloGold)" stroke-width="0.9" stroke-dasharray="1.5 5" opacity="0.85" />
+            <circle cx="100" cy="100" r="82" fill="none" stroke="url(#haloGold)" stroke-width="1" opacity="0.6" />
+
+            <!-- Outer 8 Pointed Lotus Petals -->
+            <g fill="none" stroke="url(#haloGold)" stroke-width="1.3" stroke-linejoin="round">
+              <path d="M100 12 C110 28 114 40 100 54 C86 40 90 28 100 12 Z" />
+              <path d="M100 12 C110 28 114 40 100 54 C86 40 90 28 100 12 Z" transform="rotate(45 100 100)" />
+              <path d="M100 12 C110 28 114 40 100 54 C86 40 90 28 100 12 Z" transform="rotate(90 100 100)" />
+              <path d="M100 12 C110 28 114 40 100 54 C86 40 90 28 100 12 Z" transform="rotate(135 100 100)" />
+              <path d="M100 12 C110 28 114 40 100 54 C86 40 90 28 100 12 Z" transform="rotate(180 100 100)" />
+              <path d="M100 12 C110 28 114 40 100 54 C86 40 90 28 100 12 Z" transform="rotate(225 100 100)" />
+              <path d="M100 12 C110 28 114 40 100 54 C86 40 90 28 100 12 Z" transform="rotate(270 100 100)" />
+              <path d="M100 12 C110 28 114 40 100 54 C86 40 90 28 100 12 Z" transform="rotate(315 100 100)" />
+            </g>
+
+            <!-- Inner 8 Filigree Petals (Offset 22.5°) -->
+            <g fill="url(#haloGold)" fill-opacity="0.14" stroke="url(#haloGold)" stroke-width="1.1">
+              <path d="M100 26 C108 38 110 48 100 60 C90 48 92 38 100 26 Z" transform="rotate(22.5 100 100)" />
+              <path d="M100 26 C108 38 110 48 100 60 C90 48 92 38 100 26 Z" transform="rotate(67.5 100 100)" />
+              <path d="M100 26 C108 38 110 48 100 60 C90 48 92 38 100 26 Z" transform="rotate(112.5 100 100)" />
+              <path d="M100 26 C108 38 110 48 100 60 C90 48 92 38 100 26 Z" transform="rotate(157.5 100 100)" />
+              <path d="M100 26 C108 38 110 48 100 60 C90 48 92 38 100 26 Z" transform="rotate(202.5 100 100)" />
+              <path d="M100 26 C108 38 110 48 100 60 C90 48 92 38 100 26 Z" transform="rotate(247.5 100 100)" />
+              <path d="M100 26 C108 38 110 48 100 60 C90 48 92 38 100 26 Z" transform="rotate(292.5 100 100)" />
+              <path d="M100 26 C108 38 110 48 100 60 C90 48 92 38 100 26 Z" transform="rotate(337.5 100 100)" />
+            </g>
+
+            <!-- Inner Pearl Dots on Petal Tips -->
+            <g fill="#f8e8b8">
+              <circle cx="100" cy="18" r="2.2" />
+              <circle cx="100" cy="18" r="2.2" transform="rotate(45 100 100)" />
+              <circle cx="100" cy="18" r="2.2" transform="rotate(90 100 100)" />
+              <circle cx="100" cy="18" r="2.2" transform="rotate(135 100 100)" />
+              <circle cx="100" cy="18" r="2.2" transform="rotate(180 100 100)" />
+              <circle cx="100" cy="18" r="2.2" transform="rotate(225 100 100)" />
+              <circle cx="100" cy="18" r="2.2" transform="rotate(270 100 100)" />
+              <circle cx="100" cy="18" r="2.2" transform="rotate(315 100 100)" />
+            </g>
+
+            <!-- Inner Concentric Gold Frame -->
+            <circle cx="100" cy="100" r="62" fill="none" stroke="url(#haloGold)" stroke-width="1.4" />
+            <circle cx="100" cy="100" r="56" fill="none" stroke="url(#haloGold)" stroke-width="0.9" stroke-dasharray="2 3" opacity="0.9" />
           </svg>
           <button class="seal-btn" id="openInvite" type="button" aria-label="Tap to open"></button>
         </div>
@@ -102,7 +153,7 @@
         </svg>
         <div class="hero-inner">
           <div class="odia hero-odia-blessing" id="hero-odia-blessing"></div>
-          <p class="blessing" id="hero-blessing"></p>
+          <!-- <p class="blessing" id="hero-blessing"></p> -->
           <div class="odia hero-odia-title" id="hero-odia-title"></div>
           <div class="kicker" id="hero-kicker"></div>
           <h1>
@@ -112,6 +163,7 @@
           </h1>
           <p class="hero-sub" id="hero-subtitle"></p>
           <p class="hero-date" id="hero-date"></p>
+          <p class="blessing" id="hero-blessing"></p>
           <div class="hero-actions">
             <a class="btn gold" id="hero-cta" href="#invitation"></a>
             <button class="btn ghost hero-bless-ghost" id="hero-bless-btn" type="button"></button>
@@ -235,6 +287,7 @@
         <div class="odia-kicker reveal" id="album-odia-kicker"></div>
         <div class="kicker reveal" id="album-kicker"></div>
         <h2 class="regal reveal" id="album-heading"></h2>
+        <p class="subtitle reveal" id="album-subtitle"></p>
         <div class="album" id="album-grid"></div>
       </section>
 
@@ -270,7 +323,7 @@
         </div>
         <p class="reveal" id="footer-date"></p>
         <p class="reveal" id="footer-venue"></p>
-        <p class="reveal" id="footer-compliments"></p>
+        <!-- <p class="reveal" id="footer-compliments"></p> -->
         <div class="rsvp reveal">
           <p class="rsvp-contacts" id="footer-rsvp-contacts"></p>
           <a
